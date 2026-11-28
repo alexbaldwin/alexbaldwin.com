@@ -2,6 +2,16 @@
 layout: null
 ---
 
-@import "tailwindcss/base";
-@import "tailwindcss/components";
-@import "tailwindcss/utilities";
+@import "tailwindcss" source(none);
+
+@source "{{ site.source }}/_includes";
+@source "{{ site.source }}/_layouts";
+@source "{{ site.source }}/_posts";
+@source "{{ site.source }}/*.html";
+
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "GeistSans", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}

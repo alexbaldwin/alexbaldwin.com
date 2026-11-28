@@ -9,5 +9,5 @@ gem "jekyll-feed"
 gem "jekyll-postcss-v2"
 
 gem "ruby-vips"
-gem "jekyll-og-image", "~> 2.0"
+gem "jekyll-og-image", "~> 3.1"
 gem "jekyll-last-modified-at"
